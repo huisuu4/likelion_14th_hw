@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+<div class="page-container">
+    <img src="{% static 'images/mudo.jpg' %}" alt="아기사자" width="100px">
+    <p class="tag">LikeLion_14th_hw</p>
+    <h1 class="title">2026 멋쟁이사자처럼 {{ generation }}기</h1>
+    <h6 class="welcome">Welcome Django!</h6>
+
+    
+    <div class="section">
+        <div class="section-title">🦁 2주차 세션 정리 🦁</div>
+        <ul>
+            {% for shortcut in shortcuts %}
+                <li>{{ shortcut }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+</div>
+{% endblock %}
+</body>
+
+</html>
